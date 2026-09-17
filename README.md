@@ -296,6 +296,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://static.figma.com/app/icon/1/favicon.ico" height="14" /> [Figma](https://github.com/GLips/Figma-Context-MCP) - Paste a link to your Figma design to get its data in a ready-to-implement format.
 - <img src="https://www.comet.com/favicon.ico" height="14" /> [Comet Opik](https://github.com/comet-ml/opik-mcp)<sup><sup>⭐</sup></sup> - Query and interact with LLM observability and telemetry captured by [Opik](https://github.com/comet-ml/opik) using natural language.
 - <img src="https://vscode.dev/static/stable/favicon.ico" height="14" /> [VSCode Devtools](https://github.com/biegehydra/BifrostMCP) - Connect to VSCode ide and allows using semantic tools like `find_usages`
+- 🐍 [Pandaone Guard](https://github.com/hellob1889/Pandaone-AI-Agent) - Forces every AI Agent code change (Claude Code, Cursor, Trae) to leave a structured problem/reason/approach audit record before commit. 11 MCP tools with full annotations; pre-commit hook blocks unaudited changes; GitHub Pages dashboard renders the audit trail in real time. M8ven Trust Index 100/A (Verified Publisher + Live Monitored). Python, local-first, MIT. Install: `pip install pandaone-guard==0.7.14`.
 
 <br />
 
