@@ -315,6 +315,12 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
+## 🔒 <a name="security"></a>Security
+
+> Tools for security screening and threat intelligence.
+
+- [RelayShield](https://github.com/relayshield/relayshield-firewall) - MCP firewall and threat-intel screening for agent tool calls, skills, and counterparties
+
 # Tools & Utilities
 
 > Tools that help manage, configure, and work with MCP servers. These utilities simplify the installation process and improve the user experience.
